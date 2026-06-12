@@ -1,15 +1,15 @@
 # My Practice Repo
 
-Wecome to my first GitHub repository!
+Welcome to my first GitHub repository!
 
-This project is a place to lern git and GitHub workflows.
+This project is a place to learn git and GitHub workflows.
 
-## Getting Stareted
+## Getting Started
 
 1. Clone the repo
 2. Make a change
 3. Open a pull request
 
-## Contribuing
+## Contributing
 
 Pull requests are welcome.
